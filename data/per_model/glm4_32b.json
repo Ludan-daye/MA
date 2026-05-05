@@ -1,0 +1,14 @@
+{
+  "model": "glm4_32b",
+  "regime": "Concentrated",
+  "trigger_layer": 0,
+  "sigma1": 116.788185,
+  "sigma1_sigma2_ratio": 1.530863,
+  "rq1_residual_pct": 266.941,
+  "rq2a_retain_pct": 12.62,
+  "rq3_top1_ft": null,
+  "rq4_R2_K20": 0.465637,
+  "rq5_single_delta": -96.807712,
+  "rq5_macro_delta": -17.078422,
+  "rq6_best_recovery_pct": -1.43
+}

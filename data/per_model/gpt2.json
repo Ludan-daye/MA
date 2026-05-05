@@ -1,0 +1,14 @@
+{
+  "model": "gpt2",
+  "regime": "Few-Source",
+  "trigger_layer": 3,
+  "sigma1": 40.803092,
+  "sigma1_sigma2_ratio": 3.05141,
+  "rq1_residual_pct": 39.9941,
+  "rq2a_retain_pct": 4.33,
+  "rq3_top1_ft": 0.274577,
+  "rq4_R2_K20": 0.550672,
+  "rq5_single_delta": -6.481738,
+  "rq5_macro_delta": -94.60529,
+  "rq6_best_recovery_pct": 5.22
+}

@@ -1,0 +1,14 @@
+{
+  "model": "glm4_9b",
+  "regime": "Few-Source",
+  "trigger_layer": 1,
+  "sigma1": 15.05868,
+  "sigma1_sigma2_ratio": 3.259643,
+  "rq1_residual_pct": 55.0835,
+  "rq2a_retain_pct": 4.48,
+  "rq3_top1_ft": null,
+  "rq4_R2_K20": 0.885166,
+  "rq5_single_delta": -46.453851,
+  "rq5_macro_delta": -81.75593,
+  "rq6_best_recovery_pct": 0.05
+}

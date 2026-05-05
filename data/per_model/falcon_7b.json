@@ -1,0 +1,14 @@
+{
+  "model": "falcon_7b",
+  "regime": "Few-Source",
+  "trigger_layer": 3,
+  "sigma1": 13.273572,
+  "sigma1_sigma2_ratio": 1.365324,
+  "rq1_residual_pct": 78.623,
+  "rq2a_retain_pct": 1.58,
+  "rq3_top1_ft": 0.249333,
+  "rq4_R2_K20": 0.988394,
+  "rq5_single_delta": -98.134054,
+  "rq5_macro_delta": -97.425518,
+  "rq6_best_recovery_pct": 16.67
+}

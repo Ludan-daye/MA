@@ -1,0 +1,14 @@
+{
+  "model": "yi_9b",
+  "regime": "Dispersed",
+  "trigger_layer": 8,
+  "sigma1": 5.408368,
+  "sigma1_sigma2_ratio": 1.434351,
+  "rq1_residual_pct": 127.2582,
+  "rq2a_retain_pct": 1.19,
+  "rq3_top1_ft": null,
+  "rq4_R2_K20": 0.876055,
+  "rq5_single_delta": -93.111134,
+  "rq5_macro_delta": -99.167591,
+  "rq6_best_recovery_pct": 0.46
+}

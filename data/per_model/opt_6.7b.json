@@ -1,0 +1,14 @@
+{
+  "model": "opt_6.7b",
+  "regime": "Anomaly",
+  "trigger_layer": 1,
+  "sigma1": 19.468694,
+  "sigma1_sigma2_ratio": 2.527158,
+  "rq1_residual_pct": 350.2659,
+  "rq2a_retain_pct": 49.4,
+  "rq3_top1_ft": null,
+  "rq4_R2_K20": 0.980173,
+  "rq5_single_delta": -17.545584,
+  "rq5_macro_delta": null,
+  "rq6_best_recovery_pct": 0.0
+}

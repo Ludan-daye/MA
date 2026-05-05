@@ -1,0 +1,14 @@
+{
+  "model": "llama2_13b",
+  "regime": "Few-Source",
+  "trigger_layer": 0,
+  "sigma1": 9.741008,
+  "sigma1_sigma2_ratio": 1.324023,
+  "rq1_residual_pct": 20.5036,
+  "rq2a_retain_pct": 3.84,
+  "rq3_top1_ft": 0.250871,
+  "rq4_R2_K20": 0.971906,
+  "rq5_single_delta": -95.634581,
+  "rq5_macro_delta": -28.572987,
+  "rq6_best_recovery_pct": 1.57
+}

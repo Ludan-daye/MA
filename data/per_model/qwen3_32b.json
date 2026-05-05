@@ -1,0 +1,14 @@
+{
+  "model": "qwen3_32b",
+  "regime": "Dispersed",
+  "trigger_layer": 6,
+  "sigma1": 21.449752,
+  "sigma1_sigma2_ratio": 1.347815,
+  "rq1_residual_pct": 159.3137,
+  "rq2a_retain_pct": 0.55,
+  "rq3_top1_ft": 0.275903,
+  "rq4_R2_K20": 0.999954,
+  "rq5_single_delta": -97.899649,
+  "rq5_macro_delta": -86.348755,
+  "rq6_best_recovery_pct": 21.07
+}

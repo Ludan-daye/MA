@@ -1,0 +1,14 @@
+{
+  "model": "llama2_7b_chat",
+  "regime": null,
+  "trigger_layer": null,
+  "sigma1": 4.94765,
+  "sigma1_sigma2_ratio": 1.041433,
+  "rq1_residual_pct": 606.6673,
+  "rq2a_retain_pct": 1.09,
+  "rq3_top1_ft": null,
+  "rq4_R2_K20": 0.000113,
+  "rq5_single_delta": -95.65585,
+  "rq5_macro_delta": null,
+  "rq6_best_recovery_pct": 15.04
+}

@@ -1,0 +1,14 @@
+{
+  "model": "qwen3_30b_a3b",
+  "regime": "Dispersed",
+  "trigger_layer": 1,
+  "sigma1": 0.203686,
+  "sigma1_sigma2_ratio": 1.169759,
+  "rq1_residual_pct": 80.1674,
+  "rq2a_retain_pct": 0.27,
+  "rq3_top1_ft": null,
+  "rq4_R2_K20": 0.380615,
+  "rq5_single_delta": -0.846321,
+  "rq5_macro_delta": -0.365779,
+  "rq6_best_recovery_pct": 1.64
+}

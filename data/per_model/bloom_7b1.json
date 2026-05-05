@@ -1,0 +1,14 @@
+{
+  "model": "bloom_7b1",
+  "regime": "Concentrated",
+  "trigger_layer": 3,
+  "sigma1": 15.113442,
+  "sigma1_sigma2_ratio": 1.413475,
+  "rq1_residual_pct": 1.6929,
+  "rq2a_retain_pct": 0.0,
+  "rq3_top1_ft": 0.283643,
+  "rq4_R2_K20": 0.000106,
+  "rq5_single_delta": -8.56572,
+  "rq5_macro_delta": null,
+  "rq6_best_recovery_pct": 1.4
+}

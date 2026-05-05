@@ -1,0 +1,110 @@
+{
+  "_note": "Per-document bootstrap robustness checks over 64 C4 validation documents. Available for 7 models (gpt2, gptj_6b, bloom_7b1, falcon_7b, mistral_7b_v03, qwen2.5_7b, opt_6.7b). rq1_delta_pct_ci95: 95% CI for attention-disable delta (pct) over 64 documents. Negative values = MA decreases when attention is disabled (generative mode). Positive values = MA increases (suppressive mode).",
+  "models": {
+    "gpt2": {
+      "rq1": {
+        "n_docs": 64,
+        "baseline_top1_mean": 3000.53125,
+        "baseline_top1_ci95": [
+          2994.03125,
+          3006.78359375
+        ],
+        "delta_pct_mean": 0.241,
+        "delta_pct_ci95": [
+          -0.1133,
+          0.5893
+        ]
+      }
+    },
+    "opt_6.7b": {
+      "rq1": {
+        "n_docs": 64,
+        "baseline_top1_mean": 366.6640625,
+        "baseline_top1_ci95": [
+          363.222265625,
+          369.81318359375
+        ],
+        "delta_pct_mean": 210.4507,
+        "delta_pct_ci95": [
+          204.6492,
+          216.3666
+        ]
+      }
+    },
+    "qwen2.5_7b": {
+      "rq1": {
+        "n_docs": 64,
+        "baseline_top1_mean": 11323.0625,
+        "baseline_top1_ci95": [
+          11064.778125,
+          11495.00625
+        ],
+        "delta_pct_mean": 89.2469,
+        "delta_pct_ci95": [
+          79.7197,
+          101.4295
+        ]
+      }
+    },
+    "gptj_6b": {
+      "rq1": {
+        "n_docs": 64,
+        "baseline_top1_mean": 4204.25,
+        "baseline_top1_ci95": [
+          4166.2796875,
+          4236.46953125
+        ],
+        "delta_pct_mean": -98.2085,
+        "delta_pct_ci95": [
+          -98.2785,
+          -98.1412
+        ]
+      }
+    },
+    "mistral_7b_v03": {
+      "rq1": {
+        "n_docs": 64,
+        "baseline_top1_mean": 323.69921875,
+        "baseline_top1_ci95": [
+          322.51171875,
+          325.0353515625
+        ],
+        "delta_pct_mean": -28.159,
+        "delta_pct_ci95": [
+          -32.4609,
+          -24.0494
+        ]
+      }
+    },
+    "bloom_7b1": {
+      "rq1": {
+        "n_docs": 64,
+        "baseline_top1_mean": 3641.625,
+        "baseline_top1_ci95": [
+          3607.5609375,
+          3678.8125
+        ],
+        "delta_pct_mean": -99.9365,
+        "delta_pct_ci95": [
+          -99.9371,
+          -99.9359
+        ]
+      }
+    },
+    "falcon_7b": {
+      "rq1": {
+        "n_docs": 64,
+        "baseline_top1_mean": 1880.03125,
+        "baseline_top1_ci95": [
+          1866.890234375,
+          1893.500390625
+        ],
+        "delta_pct_mean": -24.3638,
+        "delta_pct_ci95": [
+          -25.7616,
+          -22.8372
+        ]
+      }
+    }
+  }
+}

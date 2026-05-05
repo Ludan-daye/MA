@@ -1,0 +1,14 @@
+{
+  "model": "mistral_7b_v03",
+  "regime": "Concentrated",
+  "trigger_layer": 0,
+  "sigma1": 1.292208,
+  "sigma1_sigma2_ratio": 1.080026,
+  "rq1_residual_pct": 82.4316,
+  "rq2a_retain_pct": 0.83,
+  "rq3_top1_ft": 0.254476,
+  "rq4_R2_K20": 0.001674,
+  "rq5_single_delta": -83.154915,
+  "rq5_macro_delta": null,
+  "rq6_best_recovery_pct": -1.91
+}

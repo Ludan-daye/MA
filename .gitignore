@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# LaTeX
+*.aux
+*.log
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+
+# OS / editor
+.DS_Store
+*.bak
+*.swp
+*.swo
+
+# Local outputs from reproduce.sh / demo_*.sh
+output_runs/
+*.regen.png
+
+# Local outputs from re-deriving trigger layers
+code/origin_layer/output/
